@@ -24,15 +24,6 @@
 
 ![Размеры рамок](reports/figures/box_sizes.png)
 
-## Как повторить
-```
-pip install -r requirements.txt
-python src/download_images.py        # фото по ссылкам из data/manifest.csv
-jupyter nbconvert --to notebook --execute --inplace notebooks/hw2_logo_detection.ipynb
-python src/predict.py путь_к_фото
-```
-Обучение проводилось на: Tesla T4. Сиды зафиксированы, конфигурация финального обучения в `weights/args.yaml`.
-
 ## Модель
 yolo26n, 2.54 млн параметров, веса COCO. imgsz 1024, batch 16, до 100 эпох, patience 20, fliplr 0 (в логотипах есть текст), остальные аугментации по умолчанию.
 
